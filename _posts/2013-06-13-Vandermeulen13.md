@@ -21,6 +21,7 @@ lastpage: 591
 page: 568-591
 order: 568
 cycles: false
+bibtex_author: Vandermeulen, Robert and Scott, Clayton
 author:
 - given: Robert
   family: Vandermeulen
