@@ -10,6 +10,7 @@ abstract: The kernel density estimator (KDE) based on a radial positive-semidefi
   consistency of the RKDE for a class of losses and show that the RKDE converges with
   the same rate on bandwidth required for the traditional KDE. We also present a novel
   proof of the consistency of the traditional KDE.
+section: default
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: Vandermeulen13
